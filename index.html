@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="2027 南台科大車展 STUST Motor Show — 一頁式活動網站作業範本">
+  <title>2027 南台科大車展 | STUST Motor Show</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Orbitron:wght@600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- 共用 SVG 車輛圖示（用 <use href="#car"> 重複使用，不需要外部圖片） -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="car" viewBox="0 0 220 90">
+      <path fill="currentColor" d="M12 62 Q12 50 28 47 L66 42 L94 22 Q102 17 116 17 L152 17 Q164 17 172 26 L188 42 L204 46 Q212 48 212 58 L212 64 Q212 69 206 69 L12 69 Z"/>
+      <path fill="rgba(255,255,255,.35)" d="M100 26 Q104 23 114 23 L130 23 L130 42 L78 42 Z M136 23 L150 23 Q160 23 166 30 L176 42 L136 42 Z"/>
+      <circle cx="58" cy="69" r="15" fill="#111"/><circle cx="58" cy="69" r="7" fill="#c9ced6"/>
+      <circle cx="170" cy="69" r="15" fill="#111"/><circle cx="170" cy="69" r="7" fill="#c9ced6"/>
+    </symbol>
+  </svg>
+
+  <!-- ===== 導覽列 ===== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="logo">STUST<span>MOTOR SHOW</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="開啟選單" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#about">活動介紹</a></li>
+          <li><a href="#cars">展出車款</a></li>
+          <li><a href="#schedule">活動議程</a></li>
+          <li><a href="#location">交通資訊</a></li>
+          <li><a href="#faq">常見問題</a></li>
+          <li><a href="#register" class="nav-cta">立即報名</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== 主視覺 Hero ===== -->
+    <section class="hero" id="home">
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <p class="hero-tag">2027.03.20 SAT — 03.21 SUN</p>
+        <h1>南台科大車展<br><span class="accent">Drive the Future</span></h1>
+        <p class="hero-sub">超跑、電動車、經典老車與學生自製賽車齊聚南臺校園，兩天一起感受速度與設計的魅力。</p>
+
+        <div class="countdown" id="countdown" aria-live="polite">
+          <div><span id="cd-days">00</span><small>天</small></div>
+          <div><span id="cd-hours">00</span><small>時</small></div>
+          <div><span id="cd-mins">00</span><small>分</small></div>
+          <div><span id="cd-secs">00</span><small>秒</small></div>
+        </div>
+
+        <div class="hero-buttons">
+          <a href="#register" class="btn btn-primary">免費報名入場</a>
+          <a href="#cars" class="btn btn-ghost">看展出車款</a>
+        </div>
+      </div>
+      <svg class="hero-car" aria-hidden="true"><use href="#car"/></svg>
+      <div class="road" aria-hidden="true"></div>
+    </section>
+
+    <!-- ===== 活動介紹 ===== -->
+    <section class="section" id="about">
+      <div class="container">
+        <h2 class="section-title reveal">活動介紹<small>ABOUT</small></h2>
+        <div class="about-grid">
+          <p class="about-text reveal">
+            「南台科大車展」由南臺科技大學學生社團與相關系所共同籌辦，結合汽車產業、校園創意與科技應用。
+            活動期間除了靜態展車，還有電動車技術講座、學生方程式賽車展示、試乘體驗與攝影比賽，
+            歡迎校內外師生與民眾一同參與！
+          </p>
+          <div class="stats">
+            <div class="stat reveal"><strong data-count="60">0</strong><span>展出車輛</span></div>
+            <div class="stat reveal"><strong data-count="12">0</strong><span>合作車隊／品牌</span></div>
+            <div class="stat reveal"><strong data-count="8">0</strong><span>專題講座</span></div>
+            <div class="stat reveal"><strong data-count="5000">0</strong><span>預估參觀人次</span></div>
+          </div>
+        </div>
+
+        <div class="features">
+          <article class="feature reveal">
+            <div class="feature-icon">⚡</div>
+            <h3>電動車專區</h3>
+            <p>最新純電與油電車款一次看，了解充電技術與續航表現。</p>
+          </article>
+          <article class="feature reveal">
+            <div class="feature-icon">🏁</div>
+            <h3>學生賽車展示</h3>
+            <p>近距離欣賞學生團隊自行設計、製造的方程式賽車。</p>
+          </article>
+          <article class="feature reveal">
+            <div class="feature-icon">📷</div>
+            <h3>車展攝影比賽</h3>
+            <p>拍下你心中最帥的一台車，上傳即可參加抽獎與評選。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 展出車款（可篩選） ===== -->
+    <section class="section section-dark" id="cars">
+      <div class="container">
+        <h2 class="section-title reveal">展出車款<small>LINE-UP</small></h2>
+
+        <div class="filters" role="tablist" aria-label="車款分類">
+          <button class="filter active" data-filter="all">全部</button>
+          <button class="filter" data-filter="ev">電動車</button>
+          <button class="filter" data-filter="sport">跑車</button>
+          <button class="filter" data-filter="classic">經典老車</button>
+          <button class="filter" data-filter="student">學生作品</button>
+        </div>
+
+        <div class="car-grid" id="carGrid">
+          <article class="car-card" data-category="ev">
+            <div class="car-img" style="--c1:#00c6ff;--c2:#0072ff"><svg><use href="#car"/></svg></div>
+            <div class="car-body">
+              <span class="badge">電動車</span>
+              <h3>Volt-X 概念房車</h3>
+              <p>續航 600 km，搭載智慧座艙與自動輔助駕駛系統。</p>
+            </div>
+          </article>
+          <article class="car-card" data-category="sport">
+            <div class="car-img" style="--c1:#ff512f;--c2:#dd2476"><svg><use href="#car"/></svg></div>
+            <div class="car-body">
+              <span class="badge">跑車</span>
+              <h3>Redline GT</h3>
+              <p>V8 雙渦輪引擎，0–100 km/h 加速僅 3.2 秒。</p>
+            </div>
+          </article>
+          <article class="car-card" data-category="classic">
+            <div class="car-img" style="--c1:#f7b733;--c2:#fc4a1a"><svg><use href="#car"/></svg></div>
+            <div class="car-body">
+              <span class="badge">經典老車</span>
+              <h3>1972 Classic Coupe</h3>
+              <p>車主全手工修復，保留原廠內裝與鍍鉻飾條。</p>
+            </div>
+          </article>
+          <article class="car-card" data-category="student">
+            <div class="car-img" style="--c1:#11998e;--c2:#38ef7d"><svg><use href="#car"/></svg></div>
+            <div class="car-body">
+              <span class="badge">學生作品</span>
+              <h3>STUST Racing F-27</h3>
+              <p>學生團隊自製方程式賽車，碳纖維車體重量僅 210 kg。</p>
+            </div>
+          </article>
+          <article class="car-card" data-category="ev">
+            <div class="car-img" style="--c1:#8e2de2;--c2:#4a00e0"><svg><use href="#car"/></svg></div>
+            <div class="car-body">
+              <span class="badge">電動車</span>
+              <h3>Urban E 都會小車</h3>
+              <p>適合城市通勤的輕量電動車，快充 20 分鐘可達 80%。</p>
+            </div>
+          </article>
+          <article class="car-card" data-category="sport">
+            <div class="car-img" style="--c1:#232526;--c2:#5c6670"><svg><use href="#car"/></svg></div>
+            <div class="car-body">
+              <span class="badge">跑車</span>
+              <h3>Shadow RS</h3>
+              <p>賽道取向設計，主動式尾翼與全車空力套件。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 活動議程（分頁切換） ===== -->
+    <section class="section" id="schedule">
+      <div class="container">
+        <h2 class="section-title reveal">活動議程<small>SCHEDULE</small></h2>
+
+        <div class="tabs" role="tablist">
+          <button class="tab active" data-day="day1" role="tab">Day 1｜3/20（六）</button>
+          <button class="tab" data-day="day2" role="tab">Day 2｜3/21（日）</button>
+        </div>
+
+        <ol class="timeline active" id="day1">
+          <li><time>09:00</time><div><h3>開幕典禮</h3><p>校長致詞、開幕剪綵與車隊進場</p></div></li>
+          <li><time>10:30</time><div><h3>電動車技術講座</h3><p>電池管理系統與充電基礎設施的發展</p></div></li>
+          <li><time>13:00</time><div><h3>學生賽車動態展示</h3><p>操場特設展示區，近距離感受引擎聲浪</p></div></li>
+          <li><time>15:30</time><div><h3>車輛設計工作坊</h3><p>從草圖到 3D 建模，體驗汽車造型設計</p></div></li>
+        </ol>
+
+        <ol class="timeline" id="day2">
+          <li><time>09:30</time><div><h3>經典老車巡禮</h3><p>車主分享修復故事與車輛歷史</p></div></li>
+          <li><time>11:00</time><div><h3>智慧駕駛論壇</h3><p>業界講者分享 ADAS 與自駕技術應用</p></div></li>
+          <li><time>14:00</time><div><h3>攝影比賽頒獎</h3><p>公布得獎作品並抽出現場大獎</p></div></li>
+          <li><time>16:00</time><div><h3>閉幕與大合照</h3><p>感謝所有參與者，明年再見！</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== 交通資訊 ===== -->
+    <section class="section section-dark" id="location">
+      <div class="container">
+        <h2 class="section-title reveal">交通資訊<small>LOCATION</small></h2>
+        <div class="location-grid">
+          <div class="location-info reveal">
+            <h3>南臺科技大學</h3>
+            <p class="address">📍 710 臺南市永康區南台街 1 號</p>
+            <ul class="transport">
+              <li><strong>🚆 火車</strong>搭乘臺鐵至「大橋站」，步行約 10 分鐘。</li>
+              <li><strong>🚌 公車</strong>可搭乘市區公車至南臺科大周邊站牌（請以大臺南公車官網為準）。</li>
+              <li><strong>🚗 開車</strong>國道 1 號永康交流道下，依指標前往，校內設有臨時停車區。</li>
+            </ul>
+          </div>
+          <div class="map reveal">
+            <iframe
+              title="南臺科技大學地圖"
+              src="https://www.google.com/maps?q=%E5%8D%97%E8%87%BA%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8&output=embed"
+              loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 報名表單 ===== -->
+    <section class="section" id="register">
+      <div class="container narrow">
+        <h2 class="section-title reveal">立即報名<small>REGISTER</small></h2>
+        <p class="center muted">入場免費，完成報名即可參加現場抽獎！</p>
+
+        <form class="form reveal" id="regForm" novalidate>
+          <div class="field">
+            <label for="name">姓名 *</label>
+            <input type="text" id="name" name="name" placeholder="王小明" required>
+            <small class="error"></small>
+          </div>
+          <div class="field">
+            <label for="email">Email *</label>
+            <input type="email" id="email" name="email" placeholder="example@mail.com" required>
+            <small class="error"></small>
+          </div>
+          <div class="field">
+            <label for="identity">身分</label>
+            <select id="identity" name="identity">
+              <option>南臺學生</option>
+              <option>南臺教職員</option>
+              <option>校外學生</option>
+              <option>一般民眾</option>
+            </select>
+          </div>
+          <div class="field">
+            <label>參加場次 *</label>
+            <div class="checks">
+              <label><input type="checkbox" name="day" value="day1"> 3/20（六）</label>
+              <label><input type="checkbox" name="day" value="day2"> 3/21（日）</label>
+            </div>
+            <small class="error" id="dayError"></small>
+          </div>
+          <button type="submit" class="btn btn-primary full">送出報名</button>
+          <p class="form-success" id="formSuccess" hidden>🎉 報名成功！我們會寄送確認信到你的信箱。</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- ===== 常見問題 ===== -->
+    <section class="section section-dark" id="faq">
+      <div class="container narrow">
+        <h2 class="section-title reveal">常見問題<small>FAQ</small></h2>
+        <div class="faq">
+          <details>
+            <summary>參觀需要付費嗎？</summary>
+            <p>全程免費入場，建議事先線上報名，可參加現場抽獎活動。</p>
+          </details>
+          <details>
+            <summary>可以帶寵物入場嗎？</summary>
+            <p>為維護展車與參觀者安全，除導盲犬外，請勿攜帶寵物入場。</p>
+          </details>
+          <details>
+            <summary>試乘活動如何參加？</summary>
+            <p>試乘需年滿 18 歲並持有駕照，請於當天至服務台登記，名額有限。</p>
+          </details>
+          <details>
+            <summary>下雨也會照常舉辦嗎？</summary>
+            <p>主要展區位於室內與有頂棚區域，雨天照常舉辦，戶外動態展示將視天候調整。</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== 頁尾 ===== -->
+  <footer class="footer">
+    <div class="container">
+      <p class="logo">STUST<span>MOTOR SHOW</span></p>
+      <p>主辦單位：南臺科技大學 ○○系／○○社（請自行修改）</p>
+      <p class="muted small">本網站為網頁設計課程作業範本，活動日期與內容皆為示意。</p>
+      <p class="small">© <span id="year"></span> 南台科大車展. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <a href="#home" class="back-top" id="backTop" aria-label="回到頂端">↑</a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
